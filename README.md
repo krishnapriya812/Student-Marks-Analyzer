@@ -16,6 +16,10 @@ Marks restricted to a range of 0–100.
 
 ![Student Marks Analyzer](Student_Marks_Analyzer.png)
 
+## 🚀 Run in Google Colab
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/krishnapriya812/Student-Marks-Analyzer/blob/main/Student_Marks_Analyzer.ipynb)
+
 **🛠️ Technologies Used**
 
 Python
