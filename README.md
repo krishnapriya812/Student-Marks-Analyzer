@@ -12,6 +12,10 @@ Reset option to enter another student's details.
 Input validation for student name.
 Marks restricted to a range of 0–100.
 
+## 📸 Project Preview
+
+![Student Marks Analyzer](Student_Marks_Analyzer.png)
+
 **🛠️ Technologies Used**
 
 Python
